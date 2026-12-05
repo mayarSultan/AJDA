@@ -1,0 +1,7 @@
+﻿id,nameAr,typeAr,distanceKm,accreditationDemo
+HOSP_A,المستشفى أ,مستشفى متكامل,2,True
+MED_B,المركز الطبي ب,مجمع طبي,6,True
+IMG_C,مركز الأشعة ج,مركز أشعة متخصص,4,True
+LAB_D,مختبر د,مختبر طبي متخصص,3,True
+OUT_E,المنشأة هـ,منشأة خارج الشبكة,1,True
+UNC_F,المركز و,مركز طبي,2.5,

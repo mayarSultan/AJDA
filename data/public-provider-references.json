@@ -1,0 +1,181 @@
+{
+  "notice": "رصد صفحات عامة، لا إثبات لأسعار التأمين أو الشراكة أو صلاحية العروض الآن. هذه المراجع منفصلة عن المنشآت الافتراضية ولا تدخل في محرك الأهلية أو المكافآت.",
+  "records": [
+    {
+      "id": "allied-mri",
+      "serviceIds": [
+        "MRI_KNEE_NC"
+      ],
+      "provider": "المركز المتحالف للأشعة التشخيصية",
+      "location": "الرياض",
+      "scope": "رنين اعتيادي دون صبغة",
+      "cashPriceSar": 850,
+      "priceNote": "عرض نقدي منشور؛ لم يُحدد بروتوكول الركبة بدقة",
+      "reportHours": null,
+      "reportNote": null,
+      "review": {
+        "label": "لا توجد مراجعات للخدمة في نبضي",
+        "count": 0,
+        "rating": null
+      },
+      "features": "خدمة رنين دون صبغة منشورة",
+      "source": "نبضي – صفحة الخدمة",
+      "url": "https://nabdiapp.com/en/packages/539",
+      "extraSources": [],
+      "checkedDate": "2026-12-05",
+      "sourceType": "public_published",
+      "insuranceStatus": "غير متحقق",
+      "accessTimeHours": null
+    },
+    {
+      "id": "sg-mri",
+      "serviceIds": [
+        "MRI_KNEE_NC"
+      ],
+      "provider": "السعودي الألماني الصحية",
+      "location": "الفرع غير مؤكد",
+      "scope": "رنين لمنطقة واحدة دون صبغة",
+      "cashPriceSar": 950,
+      "priceNote": "عرض منشور؛ فرع الرياض وفحص الركبة يحتاجان تحققًا",
+      "reportHours": null,
+      "reportNote": null,
+      "review": null,
+      "features": "القسم يعلن توفير الرنين والموجات فوق الصوتية",
+      "source": "السعودي الألماني – صفحة العرض",
+      "url": "https://riyadh.saudigermanhealth.com/en/offer/mri-without-contrast-one-body-area",
+      "extraSources": [
+        {
+          "label": "قسم الأشعة والمختبر – الرياض",
+          "url": "https://riyadh.saudigermanhealth.com/en/department/radiology-and-laboratory-department"
+        }
+      ],
+      "checkedDate": "2026-12-05",
+      "sourceType": "public_published",
+      "insuranceStatus": "غير متحقق",
+      "accessTimeHours": null
+    },
+    {
+      "id": "allied-us",
+      "serviceIds": [
+        "US_ABD_COMPLETE"
+      ],
+      "provider": "المركز المتحالف للأشعة التشخيصية",
+      "location": "الرياض",
+      "scope": "موجات فوق صوتية اعتيادية",
+      "cashPriceSar": 250,
+      "priceNote": "عرض نقدي منشور؛ فحص البطن الكامل غير مؤكد",
+      "reportHours": null,
+      "reportNote": null,
+      "review": {
+        "label": "لا توجد مراجعات في صفحة المنشأة على نبضي",
+        "rating": null,
+        "count": 0
+      },
+      "features": "يوفر المركز خدمات الموجات فوق الصوتية",
+      "source": "نبضي – قائمة الخدمات",
+      "url": "https://nabdiapp.com/en/service-providers/30/services",
+      "extraSources": [
+        {
+          "label": "صفحة المنشأة والتقييمات",
+          "url": "https://nabdiapp.com/en/service-providers/30"
+        }
+      ],
+      "checkedDate": "2026-12-05",
+      "sourceType": "public_published",
+      "insuranceStatus": "غير متحقق",
+      "accessTimeHours": null
+    },
+    {
+      "id": "sg-us",
+      "serviceIds": [
+        "US_ABD_COMPLETE"
+      ],
+      "provider": "السعودي الألماني – قسم الأشعة",
+      "location": "الرياض",
+      "scope": "موجات فوق صوتية",
+      "cashPriceSar": null,
+      "priceNote": "لا يوجد سعر متحقق منه لفحص البطن الكامل",
+      "reportHours": null,
+      "reportNote": null,
+      "review": null,
+      "features": "توفر الموجات فوق الصوتية بحسب صفحة القسم؛ نطاق الفحص يحتاج تحققًا",
+      "source": "الموقع الرسمي – قسم الأشعة والمختبر",
+      "url": "https://riyadh.saudigermanhealth.com/en/department/radiology-and-laboratory-department",
+      "extraSources": [],
+      "checkedDate": "2026-12-05",
+      "sourceType": "public_published",
+      "insuranceStatus": "غير متحقق",
+      "accessTimeHours": null
+    },
+    {
+      "id": "qumra-cbc",
+      "serviceIds": [
+        "CBC"
+      ],
+      "provider": "مختبرات قمرة الطبية",
+      "location": "الرياض والخرج",
+      "scope": "تعداد الدم الكامل CBC",
+      "cashPriceSar": 35,
+      "priceNote": "سعر نقدي معلن؛ شروط الفرع والتغطية غير مؤكدة",
+      "reportHours": 24,
+      "reportNote": "خلال 24 ساعة بحسب إعلان الخدمة، ليس قياسًا فعليًا",
+      "review": null,
+      "features": "تعلن الخدمة توفر سحب منزلي دون رسوم في الرياض والخرج",
+      "source": "موقع قمرة – صفحة الفحص",
+      "url": "https://www.qumralabb.com/tests/cbc",
+      "extraSources": [],
+      "checkedDate": "2026-12-05",
+      "sourceType": "public_published",
+      "insuranceStatus": "غير متحقق",
+      "accessTimeHours": null
+    },
+    {
+      "id": "biocode-cbc",
+      "serviceIds": [
+        "CBC"
+      ],
+      "provider": "مختبرات بيوكود الطبية",
+      "location": "الفرع غير مؤكد",
+      "scope": "تعداد الدم الكامل CBC",
+      "cashPriceSar": 100,
+      "priceNote": "سعر منشور؛ الفرع ونطاق الطلب يحتاجان تحققًا",
+      "reportHours": 8,
+      "reportNote": "8 ساعات بحسب صفحة الفحص، ليس قياسًا فعليًا",
+      "review": null,
+      "features": "فحص CBC منشور في متجر المختبر",
+      "source": "بيوكود – صفحة الفحص",
+      "url": "https://biocode.sahsehhealth.tech/en/store/tests/complete-blood-count",
+      "extraSources": [],
+      "checkedDate": "2026-12-05",
+      "sourceType": "public_published",
+      "insuranceStatus": "غير متحقق",
+      "accessTimeHours": null
+    },
+    {
+      "id": "generation-cbc",
+      "serviceIds": [
+        "CBC"
+      ],
+      "provider": "مختبرات صحة الجيل المركزية",
+      "location": "الرياض (بحسب الصفحة)",
+      "scope": "تعداد الدم الكامل CBC",
+      "cashPriceSar": 180,
+      "priceNote": "سعر منشور؛ نطاق الطلب والتغطية غير مؤكدين",
+      "reportHours": null,
+      "reportNote": "تعلن الصفحة متوسط نتائج المختبر خلال 6 ساعات، وليس زمن CBC تحديدًا",
+      "review": {
+        "label": "تقييم عام منشور في صفحة المختبر: 4.8/5 من 5 تقييمات؛ غير متحقق من أصحابها. بعض النصوص المنشورة تشير لسرعة النتائج، ولا تتوفر عينة كافية لقياس الالتزام بالمواعيد.",
+        "rating": 4.8,
+        "count": 5
+      },
+      "features": "تعلن الصفحة إتاحة النتائج إلكترونيًا",
+      "source": "صحة الجيل – صفحة المختبر",
+      "url": "https://ghealth.sa/en/lab/generation-health-central-labs/",
+      "extraSources": [],
+      "checkedDate": "2026-12-05",
+      "sourceType": "public_published",
+      "insuranceStatus": "غير متحقق",
+      "accessTimeHours": null
+    }
+  ]
+}

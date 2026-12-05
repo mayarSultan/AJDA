@@ -1,0 +1,178 @@
+{
+  "sourceType": "synthetic",
+  "orders": [
+    {
+      "id": "AJ-26041",
+      "serviceId": "MRI_KNEE_NC",
+      "origin": "المستشفى أ — الطبيب المعالج",
+      "received": "اليوم، 10:24 ص",
+      "status": "received",
+      "originalProviderId": "HOSP_A",
+      "nonUrgent": true,
+      "latestSafeHours": 96,
+      "transferAllowed": true
+    },
+    {
+      "id": "AJ-26042",
+      "serviceId": "US_ABD_COMPLETE",
+      "origin": "المستشفى أ — الطبيب المعالج",
+      "received": "الآن",
+      "status": "received",
+      "originalProviderId": "HOSP_A",
+      "nonUrgent": true,
+      "latestSafeHours": 96,
+      "transferAllowed": true
+    },
+    {
+      "id": "AJ-26043",
+      "serviceId": "CBC",
+      "origin": "المستشفى أ — الطبيب المعالج",
+      "received": "الآن",
+      "status": "received",
+      "originalProviderId": "HOSP_A",
+      "nonUrgent": true,
+      "latestSafeHours": 96,
+      "transferAllowed": true
+    }
+  ],
+  "reviews": {
+    "MRI_KNEE_NC_HOSP_A": {
+      "rating": 4.5,
+      "count": 82,
+      "scores": [
+        4.2,
+        4.6,
+        4.8,
+        4.4
+      ],
+      "comment": "تعامل جيد، لكن انتظرت الموعد عدة أيام."
+    },
+    "MRI_KNEE_NC_MED_B": {
+      "rating": 4.6,
+      "count": 64,
+      "scores": [
+        4.5,
+        4.7,
+        4.7,
+        4.5
+      ],
+      "comment": "الموعد مناسب والاستقبال كان واضحًا."
+    },
+    "MRI_KNEE_NC_IMG_C": {
+      "rating": 4.8,
+      "count": 126,
+      "scores": [
+        4.9,
+        4.8,
+        4.7,
+        4.8
+      ],
+      "comment": "الموعد كان سريعًا والتقرير وصلني في نفس اليوم."
+    },
+    "US_ABD_COMPLETE_HOSP_A": {
+      "rating": 4.4,
+      "count": 40,
+      "scores": [
+        4.1,
+        4.6,
+        4.7,
+        4.2
+      ],
+      "comment": "الخدمة جيدة والانتظار أطول من المتوقع."
+    },
+    "US_ABD_COMPLETE_MED_B": {
+      "rating": 4.6,
+      "count": 32,
+      "scores": [
+        4.5,
+        4.7,
+        4.6,
+        4.6
+      ],
+      "comment": "حجز واضح وتعامل جيد."
+    },
+    "US_ABD_COMPLETE_IMG_C": {
+      "rating": 4.7,
+      "count": 51,
+      "scores": [
+        4.8,
+        4.7,
+        4.7,
+        4.6
+      ],
+      "comment": "استلمت النتيجة بسرعة."
+    },
+    "CBC_HOSP_A": {
+      "rating": 4.4,
+      "count": 55,
+      "scores": [
+        4.2,
+        4.5,
+        4.7,
+        4.2
+      ],
+      "comment": "الاستقبال منظم، وانتظرت قليلًا."
+    },
+    "CBC_MED_B": {
+      "rating": 4.6,
+      "count": 48,
+      "scores": [
+        4.5,
+        4.6,
+        4.7,
+        4.6
+      ],
+      "comment": "تجربة سهلة."
+    },
+    "CBC_LAB_D": {
+      "rating": 4.8,
+      "count": 92,
+      "scores": [
+        4.8,
+        4.8,
+        4.7,
+        4.9
+      ],
+      "comment": "وصلت النتيجة بسرعة."
+    },
+    "MRI_KNEE_NC_IMG_G": {
+      "rating": 4.7,
+      "count": 57,
+      "scores": [
+        4.8,
+        4.7,
+        4.7,
+        4.6
+      ]
+    }
+  },
+  "membership": {
+    "level": "Silver",
+    "points": 250,
+    "lifetimePoints": 250,
+    "tiers": [
+      {
+        "id": "Silver",
+        "threshold": 0,
+        "benefits": "مزايا أساسية وعروض الشركاء"
+      },
+      {
+        "id": "Gold",
+        "threshold": 1000,
+        "benefits": "قيمة نقاط أعلى بنسبة 20% وعروض إضافية"
+      },
+      {
+        "id": "Platinum",
+        "threshold": 3000,
+        "benefits": "قيمة نقاط أعلى بنسبة 50% وعروض مميزة"
+      }
+    ]
+  },
+  "member": {
+    "name": "أحمد",
+    "insuranceClass": "VIP",
+    "policyId": "POL-26001",
+    "networkId": "NET-VIP",
+    "region": "الرياض"
+  }
+}

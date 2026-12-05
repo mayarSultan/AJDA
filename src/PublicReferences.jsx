@@ -1,0 +1,13 @@
+import React,{useState} from 'react';
+import dataset from '../data/public-provider-references.json';
+import {publicReferences} from './provenance.mjs';
+const services=[['MRI_KNEE_NC','الرنين المغناطيسي'],['US_ABD_COMPLETE','الموجات فوق الصوتية'],['CBC','تعداد الدم الكامل']];
+export default function PublicReferences({serviceId=null}){
+ const [chosen,setChosen]=useState('MRI_KNEE_NC'),[sort,setSort]=useState('source');
+ const rows=publicReferences(dataset,serviceId||chosen,sort);
+ return <details className="source-detail public-reference-panel" key={serviceId||'all'}><summary>بيانات السوق الحقيقية المنشورة · الأسعار والخدمات ومؤشرات التجربة ({rows.length})</summary><div className="source-content">
+ <p><b>مرجع بحثي، وليس خيارات تأمينية مؤكدة.</b> هذه منشآت حقيقية وبيانات معلنة في صفحات عامة راجعناها في 5 ديسمبر 2026. الأسماء والأسعار التأمينية والانتظار والنقاط في بطاقات المحاكاة منفصلة عنها. لا حجز أو شراكة مثبتة، ولا نضمن استمرار العرض.</p>
+ <div className="row wrap">{!serviceId&&<label>الخدمة <select value={chosen} onChange={e=>setChosen(e.target.value)}>{services.map(([id,name])=><option key={id} value={id}>{name}</option>)}</select></label>}<label>الترتيب <select value={sort} onChange={e=>setSort(e.target.value)}><option value="source">المصادر</option><option value="cash">السعر النقدي المنشور</option><option value="report">مدة النتيجة المعلنة للفحص</option></select></label></div>
+ <div className="public-reference-grid">{rows.map(r=><article className="public-reference-card" key={r.id}><span className="pill">بيانات منشورة</span><h3>{r.provider}</h3><small>{r.location} · {r.scope}</small><p>{r.features}</p><div className="public-reference-metric"><small>السعر النقدي المنشور</small><b>{r.cashPriceSar==null?'غير متاح':`${r.cashPriceSar} ر.س`}</b></div><p>{r.priceNote}</p><div className="public-reference-metric"><small>مدة النتيجة المعلنة للفحص</small><b>{r.reportHours==null?'غير متاحة':`${r.reportHours} ساعة`}</b></div>{r.reportNote&&<p>{r.reportNote}</p>}<p><b>التقييمات العامة:</b> {r.review?.label||'لم نجد تقييمات مناسبة قابلة للتحقق لهذا الفحص.'}</p><p><b>متوسط الوصول للخدمة والالتزام بالمواعيد:</b> لا تتوفر بيانات كافية.</p><p><b>التغطية والأسعار التعاقدية:</b> غير متحقق منها.</p><a href={r.url} target="_blank" rel="noreferrer">المصدر: {r.source}</a>{r.extraSources.map(s=><div key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.label}</a></div>)}</article>)}</div>
+ <p>الأرقام المنشورة لا تُستخدم لحساب نقاط أو وفر التأمين؛ فالسعر النقدي قد يختلف عن سعر العقد، ونطاق الخدمات قد لا يتطابق. التقييمات المنشورة ليست قياسًا للجودة الطبية أو دليلًا على موعد متاح.</p></div></details>
+}

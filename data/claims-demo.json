@@ -1,0 +1,298 @@
+[
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "HOSP_A",
+    "insuranceClass": "VIP",
+    "region": "الرياض",
+    "count": 180,
+    "paidSar": 1500
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "HOSP_A",
+    "insuranceClass": "Platinum",
+    "region": "الرياض",
+    "count": 180,
+    "paidSar": 1500
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "HOSP_A",
+    "insuranceClass": "Gold",
+    "region": "الرياض",
+    "count": 180,
+    "paidSar": 1500
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "HOSP_A",
+    "insuranceClass": "Silver",
+    "region": "الرياض",
+    "count": 180,
+    "paidSar": 1500
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "MED_B",
+    "insuranceClass": "VIP",
+    "region": "الرياض",
+    "count": 90,
+    "paidSar": 1100
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "MED_B",
+    "insuranceClass": "Platinum",
+    "region": "الرياض",
+    "count": 90,
+    "paidSar": 1100
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "MED_B",
+    "insuranceClass": "Gold",
+    "region": "الرياض",
+    "count": 90,
+    "paidSar": 1100
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "IMG_C",
+    "insuranceClass": "VIP",
+    "region": "الرياض",
+    "count": 65,
+    "paidSar": 900
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "IMG_C",
+    "insuranceClass": "Platinum",
+    "region": "الرياض",
+    "count": 65,
+    "paidSar": 900
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "IMG_C",
+    "insuranceClass": "Silver",
+    "region": "الرياض",
+    "count": 65,
+    "paidSar": 900
+  },
+  {
+    "serviceId": "US_ABD_COMPLETE",
+    "providerId": "HOSP_A",
+    "insuranceClass": "VIP",
+    "region": "الرياض",
+    "count": 180,
+    "paidSar": 500
+  },
+  {
+    "serviceId": "US_ABD_COMPLETE",
+    "providerId": "HOSP_A",
+    "insuranceClass": "Platinum",
+    "region": "الرياض",
+    "count": 180,
+    "paidSar": 500
+  },
+  {
+    "serviceId": "US_ABD_COMPLETE",
+    "providerId": "HOSP_A",
+    "insuranceClass": "Gold",
+    "region": "الرياض",
+    "count": 180,
+    "paidSar": 500
+  },
+  {
+    "serviceId": "US_ABD_COMPLETE",
+    "providerId": "HOSP_A",
+    "insuranceClass": "Silver",
+    "region": "الرياض",
+    "count": 180,
+    "paidSar": 500
+  },
+  {
+    "serviceId": "US_ABD_COMPLETE",
+    "providerId": "MED_B",
+    "insuranceClass": "VIP",
+    "region": "الرياض",
+    "count": 90,
+    "paidSar": 400
+  },
+  {
+    "serviceId": "US_ABD_COMPLETE",
+    "providerId": "MED_B",
+    "insuranceClass": "Platinum",
+    "region": "الرياض",
+    "count": 90,
+    "paidSar": 400
+  },
+  {
+    "serviceId": "US_ABD_COMPLETE",
+    "providerId": "MED_B",
+    "insuranceClass": "Gold",
+    "region": "الرياض",
+    "count": 90,
+    "paidSar": 400
+  },
+  {
+    "serviceId": "US_ABD_COMPLETE",
+    "providerId": "IMG_C",
+    "insuranceClass": "VIP",
+    "region": "الرياض",
+    "count": 65,
+    "paidSar": 300
+  },
+  {
+    "serviceId": "US_ABD_COMPLETE",
+    "providerId": "IMG_C",
+    "insuranceClass": "Platinum",
+    "region": "الرياض",
+    "count": 65,
+    "paidSar": 300
+  },
+  {
+    "serviceId": "US_ABD_COMPLETE",
+    "providerId": "IMG_C",
+    "insuranceClass": "Silver",
+    "region": "الرياض",
+    "count": 65,
+    "paidSar": 300
+  },
+  {
+    "serviceId": "CBC",
+    "providerId": "HOSP_A",
+    "insuranceClass": "VIP",
+    "region": "الرياض",
+    "count": 180,
+    "paidSar": 150
+  },
+  {
+    "serviceId": "CBC",
+    "providerId": "HOSP_A",
+    "insuranceClass": "Platinum",
+    "region": "الرياض",
+    "count": 180,
+    "paidSar": 150
+  },
+  {
+    "serviceId": "CBC",
+    "providerId": "HOSP_A",
+    "insuranceClass": "Gold",
+    "region": "الرياض",
+    "count": 180,
+    "paidSar": 150
+  },
+  {
+    "serviceId": "CBC",
+    "providerId": "HOSP_A",
+    "insuranceClass": "Silver",
+    "region": "الرياض",
+    "count": 180,
+    "paidSar": 150
+  },
+  {
+    "serviceId": "CBC",
+    "providerId": "MED_B",
+    "insuranceClass": "VIP",
+    "region": "الرياض",
+    "count": 90,
+    "paidSar": 120
+  },
+  {
+    "serviceId": "CBC",
+    "providerId": "MED_B",
+    "insuranceClass": "Platinum",
+    "region": "الرياض",
+    "count": 90,
+    "paidSar": 120
+  },
+  {
+    "serviceId": "CBC",
+    "providerId": "MED_B",
+    "insuranceClass": "Gold",
+    "region": "الرياض",
+    "count": 90,
+    "paidSar": 120
+  },
+  {
+    "serviceId": "CBC",
+    "providerId": "LAB_D",
+    "insuranceClass": "VIP",
+    "region": "الرياض",
+    "count": 65,
+    "paidSar": 90
+  },
+  {
+    "serviceId": "CBC",
+    "providerId": "LAB_D",
+    "insuranceClass": "Platinum",
+    "region": "الرياض",
+    "count": 65,
+    "paidSar": 90
+  },
+  {
+    "serviceId": "CBC",
+    "providerId": "LAB_D",
+    "insuranceClass": "Silver",
+    "region": "الرياض",
+    "count": 65,
+    "paidSar": 90
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "J_HOSP",
+    "insuranceClass": "VIP",
+    "region": "جدة",
+    "count": 120,
+    "paidSar": 1750
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "J_HOSP",
+    "insuranceClass": "Platinum",
+    "region": "جدة",
+    "count": 120,
+    "paidSar": 1750
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "J_HOSP",
+    "insuranceClass": "Gold",
+    "region": "جدة",
+    "count": 120,
+    "paidSar": 1750
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "J_HOSP",
+    "insuranceClass": "Silver",
+    "region": "جدة",
+    "count": 120,
+    "paidSar": 1750
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "J_IMG",
+    "insuranceClass": "VIP",
+    "region": "جدة",
+    "count": 50,
+    "paidSar": 1000
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "J_IMG",
+    "insuranceClass": "Platinum",
+    "region": "جدة",
+    "count": 50,
+    "paidSar": 1000
+  },
+  {
+    "serviceId": "MRI_KNEE_NC",
+    "providerId": "J_IMG",
+    "insuranceClass": "Silver",
+    "region": "جدة",
+    "count": 50,
+    "paidSar": 1000
+  }
+]

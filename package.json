@@ -1,0 +1,21 @@
+{
+  "name": "ajda-v7-restored",
+  "version": "7.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/test.mjs",
+    "start": "node server/render-server.mjs",
+    "agent": "node server/gemini-server.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}

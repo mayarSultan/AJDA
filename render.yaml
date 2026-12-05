@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: ajda-demo
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: VITE_AJDA_AGENT_URL
+        value: /intent
+      - key: GEMINI_MODEL
+        value: gemini-3.1-flash-lite
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: AJDA_DEMO_PASSWORD
+        sync: false

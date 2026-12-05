@@ -1,0 +1,517 @@
+{
+  "meta": {
+    "project": "AJDA",
+    "version": "1.0.0",
+    "currency": "SAR",
+    "sourceType": "synthetic",
+    "noticeAr": "جميع أسماء المنشآت والأسعار التعاقدية والتغطية والمواصفات والمسافات وتقديرات الانتظار والتقارير افتراضية. لا يوجد اتصال بمواعيد حية أو بيانات مرضى حقيقية.",
+    "pricingDefinition": "insurerPaidSar is insurer liability only, excluding memberCopaySar; not a cash price. Baseline is hypothetical.",
+    "rewardCondition": "Rewards and fees are simulated, payable only under approved program terms after completed eligible service and verified settlement.",
+    "clinicalNotice": "ClinicalMatch and accreditationDemo are simulated booleans, not actual clinical decisions or accreditation evidence.",
+    "referenceDate": "2026-12-04"
+  },
+  "services": [
+    {
+      "id": "MRI_KNEE_NC",
+      "nameAr": "رنين مغناطيسي للركبة دون صبغة",
+      "nameEn": "Knee MRI without contrast",
+      "category": "imaging",
+      "sbsCode": null,
+      "referenceProviderId": "HOSP_A",
+      "rewardTiers": [
+        {
+          "minGapSar": 600,
+          "rewardSar": 100
+        },
+        {
+          "minGapSar": 400,
+          "rewardSar": 50
+        }
+      ],
+      "platformFeeSar": 50,
+      "educationalAr": "السعر الأعلى لا يضمن جودة أعلى. يلزم توافق بروتوكول التصوير مع طلب الطبيب وتقييم السلامة وخبرة المختصين."
+    },
+    {
+      "id": "US_ABD_COMPLETE",
+      "nameAr": "موجات فوق صوتية للبطن – فحص كامل",
+      "nameEn": "Complete abdominal ultrasound",
+      "category": "imaging",
+      "sbsCode": null,
+      "referenceProviderId": "HOSP_A",
+      "rewardTiers": [
+        {
+          "minGapSar": 200,
+          "rewardSar": 40
+        },
+        {
+          "minGapSar": 100,
+          "rewardSar": 20
+        }
+      ],
+      "platformFeeSar": 20,
+      "educationalAr": "قارن نطاق الفحص المطلوب وخبرة المختص ووقت التقرير، وليس السعر وحده."
+    },
+    {
+      "id": "CBC",
+      "nameAr": "صورة الدم الكاملة دون تفريق إضافي",
+      "nameEn": "Complete blood count without additional differential",
+      "category": "laboratory",
+      "sbsCode": null,
+      "referenceProviderId": "HOSP_A",
+      "rewardTiers": [
+        {
+          "minGapSar": 60,
+          "rewardSar": 15
+        },
+        {
+          "minGapSar": 30,
+          "rewardSar": 5
+        }
+      ],
+      "platformFeeSar": 5,
+      "educationalAr": "تأكد من أن التحليل يطابق طلب الطبيب، ومن إجراءات ضبط الجودة وطريقة استلام النتيجة."
+    }
+  ],
+  "providers": [
+    {
+      "id": "HOSP_A",
+      "nameAr": "المستشفى أ",
+      "typeAr": "مستشفى متكامل",
+      "distanceKm": 2,
+      "accreditationDemo": true,
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold",
+        "Silver"
+      ],
+      "region": "الرياض"
+    },
+    {
+      "id": "MED_B",
+      "nameAr": "المركز الطبي ب",
+      "typeAr": "مجمع طبي",
+      "distanceKm": 6,
+      "accreditationDemo": true,
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold"
+      ],
+      "region": "الرياض"
+    },
+    {
+      "id": "IMG_C",
+      "nameAr": "مركز الأشعة ج",
+      "typeAr": "مركز أشعة متخصص",
+      "distanceKm": 4,
+      "accreditationDemo": true,
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Silver"
+      ],
+      "region": "الرياض"
+    },
+    {
+      "id": "LAB_D",
+      "nameAr": "مختبر د",
+      "typeAr": "مختبر طبي متخصص",
+      "distanceKm": 3,
+      "accreditationDemo": true,
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Silver"
+      ],
+      "region": "الرياض"
+    },
+    {
+      "id": "OUT_E",
+      "nameAr": "المنشأة هـ",
+      "typeAr": "منشأة خارج الشبكة",
+      "distanceKm": 1,
+      "accreditationDemo": true,
+      "insuranceClasses": [],
+      "region": "الرياض"
+    },
+    {
+      "id": "UNC_F",
+      "nameAr": "المركز و",
+      "typeAr": "مركز طبي",
+      "distanceKm": 2.5,
+      "accreditationDemo": null,
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold",
+        "Silver"
+      ],
+      "region": "الرياض"
+    },
+    {
+      "id": "IMG_G",
+      "nameAr": "مركز الأشعة ن",
+      "typeAr": "مركز أشعة متخصص",
+      "distanceKm": 5,
+      "accreditationDemo": true,
+      "insuranceClasses": [
+        "VIP",
+        "Platinum"
+      ],
+      "region": "الرياض"
+    },
+    {
+      "id": "J_HOSP",
+      "nameAr": "مستشفى جدة أ",
+      "typeAr": "مستشفى متكامل",
+      "distanceKm": 2,
+      "accreditationDemo": true,
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold",
+        "Silver"
+      ],
+      "region": "جدة"
+    },
+    {
+      "id": "J_IMG",
+      "nameAr": "مركز أشعة جدة ب",
+      "typeAr": "مركز أشعة متخصص",
+      "distanceKm": 4,
+      "accreditationDemo": true,
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Silver"
+      ],
+      "region": "جدة"
+    }
+  ],
+  "offers": [
+    {
+      "id": "MRI_KNEE_NC_HOSP_A",
+      "serviceId": "MRI_KNEE_NC",
+      "providerId": "HOSP_A",
+      "insurerPaidSar": 1500,
+      "memberCopaySar": 50,
+      "waitHours": 72,
+      "reportHours": 24,
+      "specificationsAr": "1.5T؛ بروتوكول ركبة دون صبغة؛ تقرير اختصاصي",
+      "advantagesAr": "قريب؛ خدمات متعددة",
+      "tradeoffAr": "وقت وصول أطول",
+      "inNetwork": true,
+      "clinicalMatch": true,
+      "covered": true,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "id": "MRI_KNEE_NC_MED_B",
+      "serviceId": "MRI_KNEE_NC",
+      "providerId": "MED_B",
+      "insurerPaidSar": 1100,
+      "memberCopaySar": 50,
+      "waitHours": 24,
+      "reportHours": 24,
+      "specificationsAr": "1.5T؛ بروتوكول ركبة دون صبغة؛ تقرير اختصاصي",
+      "advantagesAr": "وقت وصول أقصر",
+      "tradeoffAr": "أبعد عن موقع المستفيد",
+      "inNetwork": true,
+      "clinicalMatch": true,
+      "covered": true,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold"
+      ]
+    },
+    {
+      "id": "MRI_KNEE_NC_IMG_C",
+      "serviceId": "MRI_KNEE_NC",
+      "providerId": "IMG_C",
+      "insurerPaidSar": 900,
+      "memberCopaySar": 50,
+      "waitHours": 4,
+      "reportHours": 12,
+      "specificationsAr": "1.5T؛ بروتوكول ركبة دون صبغة؛ تقرير اختصاصي",
+      "advantagesAr": "مركز متخصص؛ وقت وصول وتقرير أسرع",
+      "tradeoffAr": "ليس مستشفى متكاملًا",
+      "inNetwork": true,
+      "clinicalMatch": true,
+      "covered": true,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Silver"
+      ]
+    },
+    {
+      "id": "MRI_KNEE_NC_OUT_E",
+      "serviceId": "MRI_KNEE_NC",
+      "providerId": "OUT_E",
+      "insurerPaidSar": 700,
+      "memberCopaySar": null,
+      "waitHours": 2,
+      "reportHours": 12,
+      "specificationsAr": "1.5T؛ بروتوكول ركبة دون صبغة",
+      "advantagesAr": "قريب",
+      "tradeoffAr": "خارج الشبكة",
+      "inNetwork": false,
+      "clinicalMatch": true,
+      "covered": false,
+      "sourceType": "synthetic",
+      "insuranceClasses": []
+    },
+    {
+      "id": "MRI_KNEE_NC_UNC_F",
+      "serviceId": "MRI_KNEE_NC",
+      "providerId": "UNC_F",
+      "insurerPaidSar": 650,
+      "memberCopaySar": null,
+      "waitHours": 2,
+      "reportHours": 10,
+      "specificationsAr": "المواصفات غير مؤكدة",
+      "advantagesAr": "وقت وصول قصير",
+      "tradeoffAr": "يلزم التحقق من الملاءمة والاعتماد",
+      "inNetwork": true,
+      "clinicalMatch": null,
+      "covered": null,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "id": "US_ABD_COMPLETE_HOSP_A",
+      "serviceId": "US_ABD_COMPLETE",
+      "providerId": "HOSP_A",
+      "insurerPaidSar": 500,
+      "memberCopaySar": 30,
+      "waitHours": 48,
+      "reportHours": 12,
+      "specificationsAr": "فحص كامل للبطن؛ تقرير اختصاصي",
+      "advantagesAr": "قريب؛ خدمات متعددة",
+      "tradeoffAr": "وقت وصول أطول",
+      "inNetwork": true,
+      "clinicalMatch": true,
+      "covered": true,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "id": "US_ABD_COMPLETE_MED_B",
+      "serviceId": "US_ABD_COMPLETE",
+      "providerId": "MED_B",
+      "insurerPaidSar": 400,
+      "memberCopaySar": 30,
+      "waitHours": 24,
+      "reportHours": 12,
+      "specificationsAr": "فحص كامل للبطن؛ تقرير اختصاصي",
+      "advantagesAr": "وقت وصول أقصر",
+      "tradeoffAr": "أبعد",
+      "inNetwork": true,
+      "clinicalMatch": true,
+      "covered": true,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold"
+      ]
+    },
+    {
+      "id": "US_ABD_COMPLETE_IMG_C",
+      "serviceId": "US_ABD_COMPLETE",
+      "providerId": "IMG_C",
+      "insurerPaidSar": 300,
+      "memberCopaySar": 30,
+      "waitHours": 4,
+      "reportHours": 6,
+      "specificationsAr": "فحص كامل للبطن؛ تقرير اختصاصي",
+      "advantagesAr": "مركز متخصص؛ تقرير أسرع",
+      "tradeoffAr": "ليس مستشفى متكاملًا",
+      "inNetwork": true,
+      "clinicalMatch": true,
+      "covered": true,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Silver"
+      ]
+    },
+    {
+      "id": "CBC_HOSP_A",
+      "serviceId": "CBC",
+      "providerId": "HOSP_A",
+      "insurerPaidSar": 150,
+      "memberCopaySar": 10,
+      "waitHours": 24,
+      "reportHours": 8,
+      "specificationsAr": "CBC مطابق للطلب؛ ضبط جودة مفترض",
+      "advantagesAr": "قريب؛ خدمات متعددة",
+      "tradeoffAr": "وقت وصول أطول",
+      "inNetwork": true,
+      "clinicalMatch": true,
+      "covered": true,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "id": "CBC_MED_B",
+      "serviceId": "CBC",
+      "providerId": "MED_B",
+      "insurerPaidSar": 120,
+      "memberCopaySar": 10,
+      "waitHours": 8,
+      "reportHours": 6,
+      "specificationsAr": "CBC مطابق للطلب؛ ضبط جودة مفترض",
+      "advantagesAr": "وقت وصول أقصر",
+      "tradeoffAr": "أبعد",
+      "inNetwork": true,
+      "clinicalMatch": true,
+      "covered": true,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold"
+      ]
+    },
+    {
+      "id": "CBC_LAB_D",
+      "serviceId": "CBC",
+      "providerId": "LAB_D",
+      "insurerPaidSar": 90,
+      "memberCopaySar": 10,
+      "waitHours": 2,
+      "reportHours": 4,
+      "specificationsAr": "CBC مطابق للطلب؛ ضبط جودة مفترض",
+      "advantagesAr": "مختبر متخصص؛ نتائج أسرع",
+      "tradeoffAr": "لا يوفر خدمات المستشفى",
+      "inNetwork": true,
+      "clinicalMatch": true,
+      "covered": true,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Silver"
+      ]
+    },
+    {
+      "id": "CBC_UNC_F",
+      "serviceId": "CBC",
+      "providerId": "UNC_F",
+      "insurerPaidSar": 70,
+      "memberCopaySar": null,
+      "waitHours": 1,
+      "reportHours": 3,
+      "specificationsAr": "نطاق التحليل غير مؤكد",
+      "advantagesAr": "وقت وصول قصير",
+      "tradeoffAr": "يلزم التحقق",
+      "inNetwork": true,
+      "clinicalMatch": null,
+      "covered": null,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "id": "MRI_KNEE_NC_IMG_G",
+      "serviceId": "MRI_KNEE_NC",
+      "providerId": "IMG_G",
+      "insurerPaidSar": 800,
+      "memberCopaySar": 50,
+      "waitHours": 2,
+      "reportHours": 10,
+      "specificationsAr": "1.5T؛ بروتوكول ركبة دون صبغة؛ تقرير اختصاصي",
+      "advantagesAr": "وقت وصول أقصر؛ مركز متخصص؛ تقرير سريع",
+      "tradeoffAr": "يبعد 5 كم",
+      "inNetwork": true,
+      "clinicalMatch": true,
+      "covered": true,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum"
+      ],
+      "release": "alert"
+    },
+    {
+      "id": "MRI_KNEE_NC_J_HOSP",
+      "serviceId": "MRI_KNEE_NC",
+      "providerId": "J_HOSP",
+      "insurerPaidSar": 1750,
+      "memberCopaySar": 50,
+      "waitHours": 72,
+      "reportHours": 24,
+      "specificationsAr": "1.5T؛ بروتوكول ركبة دون صبغة؛ تقرير اختصاصي",
+      "advantagesAr": "قريب؛ خدمات متعددة",
+      "tradeoffAr": "وقت وصول أطول",
+      "inNetwork": true,
+      "clinicalMatch": true,
+      "covered": true,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Gold",
+        "Silver"
+      ]
+    },
+    {
+      "id": "MRI_KNEE_NC_J_IMG",
+      "serviceId": "MRI_KNEE_NC",
+      "providerId": "J_IMG",
+      "insurerPaidSar": 1000,
+      "memberCopaySar": 50,
+      "waitHours": 4,
+      "reportHours": 12,
+      "specificationsAr": "1.5T؛ بروتوكول ركبة دون صبغة؛ تقرير اختصاصي",
+      "advantagesAr": "مركز متخصص؛ وقت وصول وتقرير أسرع",
+      "tradeoffAr": "ليس مستشفى متكاملًا",
+      "inNetwork": true,
+      "clinicalMatch": true,
+      "covered": true,
+      "sourceType": "synthetic",
+      "insuranceClasses": [
+        "VIP",
+        "Platinum",
+        "Silver"
+      ]
+    }
+  ],
+  "insuranceClasses": [
+    "VIP",
+    "Platinum",
+    "Gold",
+    "Silver"
+  ]
+}
